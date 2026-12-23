@@ -1,0 +1,1 @@
+This is the repo for project based learning for rust. It will find many small and foolish project which I will do during my learning journey of rust. The goal is to learn rust by doing small projects and learning from mistakes.
